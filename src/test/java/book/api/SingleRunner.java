@@ -6,7 +6,7 @@ class UsersRunner {
     
     @Karate.Test
     Karate testUsers() {
-        return Karate.run("GetUserDetail").relativeTo(getClass());
+        return Karate.run("DeleteUser").relativeTo(getClass());
     }    
 
 }

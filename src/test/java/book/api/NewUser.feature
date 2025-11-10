@@ -1,8 +1,8 @@
 Feature: Create New user
 
-  Background:
+Background:
     * def path = '/Account/v1/User'
-  Scenario: create new user with valid username and password
+Scenario: create new user with valid username and password
     Given url baseUrl
     And path path
     And header Content-Type = 'application/json'
@@ -13,7 +13,7 @@ Feature: Create New user
     * print 'Response:', response
     * def userId = response.userID
     * def userName = response.username
-  Scenario Outline: create new user negative tests with <title>
+Scenario Outline: create new user negative tests with <title>
     * def payload = { userName: <userName>, password: <password> }
     Given url baseUrl
     And path path

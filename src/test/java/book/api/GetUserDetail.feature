@@ -1,5 +1,6 @@
 Feature: Get Detail of User
-  Background:
+
+Background:
     * def path = '/Account/v1/User'
     * def pathBook = 'BookStore/v1/Books'
     * def pathGenerateToken = '/Account/v1/GenerateToken'
