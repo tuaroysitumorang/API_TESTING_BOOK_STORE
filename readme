@@ -1,0 +1,27 @@
+# API Automation Test - Karate Framework
+
+This project contains automated API testing using **Karate**, **Java**, and **Maven**.
+
+---
+
+## 📌 Prerequisites (Dependencies)
+
+Make sure the following tools are installed:
+
+| Tool | Version (recommended) |
+|------|------------------------|
+| Java | 11 or 17               |
+| Maven | 3.8+                  |
+| IDE (optional) | IntelliJ / VS Code |
+
+Check version:
+```bash
+java -version
+mvn -version
+
+
+✅ Run all tests
+mvn test
+
+✅ Run specific feature
+mvn clean  test -Dtest=UsersRunner

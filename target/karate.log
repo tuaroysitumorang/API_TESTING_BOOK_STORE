@@ -1,0 +1,11 @@
+20:42:36.108 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+20:42:36.796 [main] DEBUG com.intuit.karate - request:
+1 > POST https://demoqa.com/Account/v1/User
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 86
+1 > Host: demoqa.com
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.16)
+1 > Accept-Encoding: gzip,deflate
+{"userName":"karateUserdc901b1d-4e36-4d9b-9667-dcdce637939d","password":"Karate@1234"}
+
